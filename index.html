@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surat cinta untuk dewan guru hebat RM</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#b71c1c,#e53935);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    text-align:center;
+}
+
+.envelope{
+    width:300px;
+    height:200px;
+    background:#fff;
+    position:relative;
+    margin:auto;
+    cursor:pointer;
+    border-radius:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+    transition:0.5s;
+}
+
+.envelope:hover{
+    transform:scale(1.05);
+}
+
+.flap{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#d32f2f;
+    clip-path:polygon(0 0,100% 0,50% 55%);
+    transition:1s;
+    z-index:2;
+}
+
+.surat{
+    width:90%;
+    background:white;
+    position:absolute;
+    left:5%;
+    top:15px;
+    padding:20px;
+    border-radius:8px;
+    transform:translateY(120px);
+    opacity:0;
+    transition:1s;
+    text-align:left;
+    z-index:1;
+}
+
+.open .flap{
+    transform:rotateX(180deg);
+    transform-origin:top;
+}
+
+.open .surat{
+    transform:translateY(-120px);
+    opacity:1;
+}
+
+h2{
+    color:#b71c1c;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.running{
+    position:absolute;
+    top:30px;
+    width:100%;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+}
+
+marquee{
+    text-shadow:2px 2px 5px black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="running">
+    <marquee>
+        📢 Pengumuman Libur Akhir Semester MTs & MA Riyadhul Musthofa 📢
+    </marquee>
+</div>
+
+<div class="container">
+
+    <div class="envelope" onclick="bukaSurat()" id="amplop">
+        <div class="flap"></div>
+
+        <div class="surat">
+            <h2>Untuk Bapak/Ibu Guru RM</h2>
+
+           
+                <p>
+               
+            Assalamu'alaikum Warahmatullahi Wabarakatuh.
+            
+            </p>
+
+            <br>
+
+            <p>
+                SELAMAT BERLIBURR BAPAK/IBU GURUU <3
+            </p>
+
+            <br>
+
+            <p>
+                Libur akhir semester dilaksanakan mulai
+                <b>22 Juni 2026</b> sampai dengan
+                <b>12 Juli 2026</b>.
+            </p>
+
+            <br>
+
+            <p>
+                Kegiatan belajar mengajar kembali dimulai pada
+                <b>13 Juli 2026</b>.
+            </p>
+
+            <br>
+
+            <p>
+                Selamat menikmati masa liburan bersama keluarga.
+                Semoga sehat dan bahagia selalu.
+            </p>
+
+            <br>
+
+            <p style="text-align:right;">
+                MTs & MA Riyadhul Musthofa ❤️
+            </p>
+        </div>
+    </div>
+
+    <br>
+    <p style="color:white;">
+        ✉️ Klik amplop untuk membuka surat
+    </p>
+
+</div>
+
+<script>
+function bukaSurat(){
+    document.getElementById("amplop").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
